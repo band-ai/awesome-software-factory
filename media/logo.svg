@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Software factory logo">
+  <style>.line{stroke:#272727}@media (prefers-color-scheme:dark){.line{stroke:#FFFBE6}}</style>
+  <path fill="#00DF9F" d="M25 104 C23 97 26 91 30 89 C27 85 29 80 33 81 C35 77 43 77 45 83 C49 87 49 97 48 104 Z"/>
+  <path fill="#A178FF" d="M47 104 C45 93 47 79 57 77 C65 75 71 83 69 91 C73 94 72 101 70 104 Z"/>
+  <path fill="#FE4549" d="M69 104 C68 97 72 91 78 90 C78 85 82 82 86 85 C89 87 88 90 87 92 C93 94 96 100 95 104 Z"/>
+  <g fill="#fff">
+    <ellipse cx="34" cy="89" rx="3" ry="3.6"/><ellipse cx="41" cy="89" rx="3" ry="3.6"/>
+    <ellipse cx="55" cy="86" rx="3" ry="3.6"/><ellipse cx="62" cy="86" rx="3" ry="3.6"/>
+    <ellipse cx="78" cy="97" rx="3" ry="3.6"/><ellipse cx="85" cy="97" rx="3" ry="3.6"/>
+  </g>
+  <g fill="#272727">
+    <circle cx="35.3" cy="89.6" r="1.7"/><circle cx="42.3" cy="89.6" r="1.7"/>
+    <circle cx="55.4" cy="84.6" r="1.7"/><circle cx="62.4" cy="84.6" r="1.7"/>
+    <circle cx="76.8" cy="97.6" r="1.7"/><circle cx="83.8" cy="97.6" r="1.7"/>
+  </g>
+  <g class="line" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 106 V60 L40 46 V60 L62 46 V60 L84 46 V24 H100 V106"/>
+    <path d="M12 106 H116"/>
+  </g>
+</svg>
