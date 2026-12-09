@@ -39,6 +39,7 @@ You choose the coding agents. The platform supplies the shared place where they 
 - [Kiro Crew](https://github.com/kirodotdev/KiroCrew) - Persistent workspace for the Kiro CLI, or Claude, Codex, Copilot, Goose, and OpenCode through ACP, that enforces tool approvals at a gateway and routes them to Slack, Teams, and other chat apps.
 - [Multica](https://github.com/multica-ai/multica) - Issue board where agents such as Claude Code, Codex, Cursor, and Copilot CLI are assignees. A squad leader agent routes issues by @mention, work lands in review, and an inbox collects decisions for you. Source-available.
 - [Paperclip](https://github.com/paperclipai/paperclip) - Self-hosted server where agents such as Claude Code, Codex, Cursor, and OpenCode sit in an org chart and delegate tickets up and down it. People set goals, budgets, and approval stages, and can pause or reassign work. Aimed at running a whole company, not only code.
+- [ProPR](https://propr.dev/) - Label a GitHub issue and ProPR runs your coding agent in a dedicated Docker container and Git worktree. It opens a pull request for a person to review and merge. Apache-2.0; optional hosted services.
 
 ### Delegation from team tools
 
