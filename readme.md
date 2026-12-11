@@ -38,6 +38,7 @@ You choose the coding agents. The platform supplies the shared place where they 
 - [Kandev](https://github.com/kdlbs/kandev) - Kanban where each workflow step can use a different agent, for example Claude plans, Copilot implements, and Codex reviews, with gates between steps and a person reviewing every change.
 - [Kiro Crew](https://github.com/kirodotdev/KiroCrew) - Persistent workspace for the Kiro CLI, or Claude, Codex, Copilot, Goose, and OpenCode through ACP, that enforces tool approvals at a gateway and routes them to Slack, Teams, and other chat apps.
 - [Multica](https://github.com/multica-ai/multica) - Issue board where agents such as Claude Code, Codex, Cursor, and Copilot CLI are assignees. A squad leader agent routes issues by @mention, work lands in review, and an inbox collects decisions for you. Source-available.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Give the Commander a repository task and it hands implementation or review to installed coding agents such as Claude Code, Codex, and OpenCode in a local-first desktop workspace. Developers review the changes and decide what to merge.
 - [Paperclip](https://github.com/paperclipai/paperclip) - Self-hosted server where agents such as Claude Code, Codex, Cursor, and OpenCode sit in an org chart and delegate tickets up and down it. People set goals, budgets, and approval stages, and can pause or reassign work. Aimed at running a whole company, not only code.
 
 ### Delegation from team tools
