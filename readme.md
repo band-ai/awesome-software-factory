@@ -100,6 +100,7 @@ Split work across many coding agents and bring the results back.
 - [CLI Agent Orchestrator](https://github.com/awslabs/cli-agent-orchestrator) - AWS Labs tool where a supervisor agent delegates to Claude Code, Kiro, Codex, and other agent CLIs, each in its own tmux session.
 - [Gas City](https://github.com/gastownhall/gascity) - Platform for building factories from formulas that define the work, with each step gated on review.
 - [Claude Code agent teams](https://code.claude.com/docs/en/agent-teams) - Experimental mode where a lead session spawns teammates that claim work from a shared task list and message each other directly. Off by default.
+- [Software Factory](https://github.com/agentrail-co/software-factory) - Assigns labeled issues to sandboxed coding agents, runs checks in a fresh offline container, and asks a reviewer to approve the resulting commit. Preview.
 
 ### Specs and task tracking
 
