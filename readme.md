@@ -86,6 +86,7 @@ Complete pipelines you can fork and adapt.
 - [eve Software Factory Template](https://github.com/vercel-labs/eve-software-factory-template) - Vercel Labs template where tasks pass four agent stations to a reviewed draft PR that you mark ready and merge.
 - [addyosmani/factory](https://github.com/addyosmani/factory) - Installs a factory into a GitHub repo on stock Claude Code, with no orchestrator service. People own ambiguous requirements and every merge.
 - [dark-factory-experiment](https://github.com/coleam00/dark-factory-experiment) - A lights-off experiment where people only file issues and promote releases, and a validator checks each outcome against the issue without reading the plan.
+- [Self-Improving Software Factory](https://github.com/intelligent-iterations/self-improving-software-factory) - Label a GitHub issue and separate Codex agents triage, build, verify, and review it in their own containers, with your checks rerun in a clean one. You approve specs for vague issues and merge every PR, including the ones that change its own instructions.
 
 ### Orchestrators
 
